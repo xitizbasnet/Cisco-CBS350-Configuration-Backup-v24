@@ -69,12 +69,12 @@ A timestamped folder will appear on your Desktop containing one subfolder per sw
 Desktop/
 └── Cisco_Config_Backup_December_17_2026_09-10-25/
     ├── Cisco_Backup_Summary_December_17_2026_09-10-45_By_John_Doe.xlsx
-    ├── SW-CORE-01_172.16.17.2/
-    │   ├── SW-CORE-01_172.16.17.2_running_Config.cfg
-    │   └── SW-CORE-01_172.16.17.2_startup-config.cfg
-    ├── SW-ACCESS-02_172.16.17.3/
-    │   ├── SW-ACCESS-02_172.16.17.3_running_Config.cfg
-    │   └── SW-ACCESS-02_172.16.17.3_startup-config.cfg
+    ├── SW-CORE-01_192.168.1.2/
+    │   ├── SW-CORE-01_192.168.1.2_running_Config.cfg
+    │   └── SW-CORE-01_192.168.1.2_startup-config.cfg
+    ├── SW-ACCESS-02_192.168.1.3/
+    │   ├── SW-ACCESS-02_192.168.1.3_running_Config.cfg
+    │   └── SW-ACCESS-02_192.168.1.3_startup-config.cfg
     └── ...
 ```
 
@@ -147,13 +147,4 @@ python cisco_config_backup_v24.py
 3. Wait for all switches to complete; the backup folder and Excel report will open automatically.
 
 ---
-
-## Notes Before Publishing to GitHub
-
-- **Sanitize IP Addresses:** Replace any real internal IPs in `SWITCH_IPS` with placeholder addresses (e.g., `192.0.2.x`) before pushing publicly.
-- **Ignore Backup Outputs:** Add `*.cfg`, `*.xlsx`, `__pycache__/`, and local backup folders to your `.gitignore` so sensitive switch configs are never committed.
-- **Platform Note:** Running on Linux or macOS requires replacing the Windows-specific `ctypes` Desktop/ANSI calls and `os.startfile()`.
-
-## License
-
-Add your preferred license here (e.g., MIT License).
+ 
